@@ -1,0 +1,59 @@
+/Users/humza/Downloads/erdos675-translation-lean.4ypvhg/Solution.lean:197:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/humza/Downloads/erdos675-translation-lean.4ypvhg/Solution.lean:198:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/humza/Downloads/erdos675-translation-lean.4ypvhg/Solution.lean:197:6: warning: Unused tactic linter: `exact pow_lt_pow_right₀ (by omega) hh` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/humza/Downloads/erdos675-translation-lean.4ypvhg/Solution.lean:198:6: warning: Unused tactic linter: `exact?` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/humza/Downloads/erdos675-translation-lean.4ypvhg/Solution.lean:328:10: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/humza/Downloads/erdos675-translation-lean.4ypvhg/Solution.lean:329:10: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/humza/Downloads/erdos675-translation-lean.4ypvhg/Solution.lean:393:20: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/humza/Downloads/erdos675-translation-lean.4ypvhg/Solution.lean:395:20: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/humza/Downloads/erdos675-translation-lean.4ypvhg/Solution.lean:328:10: warning: Unused tactic linter: `exact pow_le_pow_right₀ (by omega) (by decide)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/humza/Downloads/erdos675-translation-lean.4ypvhg/Solution.lean:329:10: warning: Unused tactic linter: `gcongr` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/humza/Downloads/erdos675-translation-lean.4ypvhg/Solution.lean:393:20: warning: Unused tactic linter: `exact pow_le_pow_right₀ (by omega) (by decide)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/humza/Downloads/erdos675-translation-lean.4ypvhg/Solution.lean:395:20: warning: Unused tactic linter: `gcongr` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/humza/Downloads/erdos675-translation-lean.4ypvhg/Solution.lean:732:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/humza/Downloads/erdos675-translation-lean.4ypvhg/Solution.lean:758:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/humza/Downloads/erdos675-translation-lean.4ypvhg/Solution.lean:732:24: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/humza/Downloads/erdos675-translation-lean.4ypvhg/Solution.lean:758:24: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos675Exact.factorial_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos675Exact.unique_large_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos675Exact.medium_averaging' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos675Exact.largeFactors_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos675Exact.finite_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos675Exact.sparse_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos675Exact.universal_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos675Exact.exceptional_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos675Exact.exceptional_negligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos675Exact.erdos_675' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos675Exact.universal_sparse_extension' depends on axioms: [propext, Classical.choice, Quot.sound]

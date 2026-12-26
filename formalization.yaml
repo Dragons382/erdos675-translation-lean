@@ -1,0 +1,110 @@
+version: "v0.4"
+
+project:
+  name: "Erdos Problem 675(ii): Universal Sparse Prime Extensions"
+  description: >-
+    A Lean formalization of an affirmative answer to
+    the prime-partition translation-property question
+    in Erdos Problem 675(ii). A quantitative extension
+    constructs a single set D of primes containing at
+    most x^(3/4) primes up to every natural number x,
+    such that every prime set containing D generates
+    a multiplicative set with the translation property.
+    The proof uses elementary finite averaging,
+    factorial divisibility, prime-factor bounds, and
+    Chebyshev's prime-counting estimate.
+  authors:
+    - "Humza Anwar"
+  responsible_maintainers:
+    - "Humza Anwar"
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.NT", "math.LO"]
+  msc2020: ["11N25", "03B35"]
+
+sources:
+  - title: "Erdos Problem 675"
+    type: web discussion
+    relationship: adapts
+    location: "https://www.erdosproblems.com/675"
+    note: "Formalizes the affirmative prime-partition question and establishes a quantitative extension."
+
+  - title: "Some Unconventional Problems in Number Theory"
+    authors: ["Paul Erdos"]
+    type: paper
+    relationship: background
+    location: "https://combinatorica.hu/~p_erdos/1979-22.pdf"
+    note: "Original translation-property questions, from 1979."
+
+  - title: "Translation property for integers built from a prescribed proportion of the primes"
+    authors: ["Liam Price"]
+    type: web discussion
+    relationship: background
+    location: "https://erdosproblems.ai/wiki/problems/integer_sequences/E0675/claims/2026_07_27_price"
+    note: "Earlier affirmative proof claim; mathematical priority is not claimed here."
+
+  - title: "Yi Yu's density one-half partition for the translation property"
+    authors: ["Yi Yu"]
+    type: web discussion
+    relationship: background
+    location: "https://erdosproblems.ai/wiki/problems/integer_sequences/E0675/claims/2026_12_02_yu"
+    note: "Related earlier averaging construction. Its full proof has not been independently reviewed by the maintainer."
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/675.lean"
+    relationship: adapts
+    note: "Matches the affirmative part (ii) statement and definitions, under the standalone namespace Erdos675Exact."
+
+status:
+  scope: >-
+    Unconditional affirmative answer to part (ii)
+    and a universal exceptional-set counting bound
+    of x^(3/4). Parts (i) and (iii), optimality,
+    arbitrarily slow sparsity, simultaneous multiple
+    translations, and research novelty are not claimed.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: agent
+      models: ["OpenAI ChatGPT"]
+      framework: "ChatGPT and local Lean verification"
+      tool_setup: "Human-directed AI-assisted proof construction, Lean implementation, and iterative compiler checking."
+  spend_usd: "Not separately tracked"
+  notes: "The maintainer executed the local Lean audits."
+
+fidelity:
+  divergences: >-
+    The original affirmative part (ii) statement is
+    reproduced under a standalone namespace.
+    The additional quantitative theorem is explicitly
+    distinguished from the original question.
+
+review:
+  status: self-assessed
+  reviewers: ["Humza Anwar"]
+  notes: >-
+    The original V002 proof was reported to pass ten
+    local axiom audits. Independent Palomar verification
+    and external mathematical review remain pending.
+
+alignment:
+  namespace: "Erdos675Exact"
+  statements:
+    - source: "Erdos Problem 675(ii)"
+      lean: "Erdos675Exact.erdos_675"
+      module: "Solution"
+      status: proved
+
+    - source: "Universal sparse exceptional prime set"
+      lean: "Erdos675Exact.universal_sparse_extension"
+      module: "Solution"
+      status: proved
+
+acknowledgements: >-
+  Paul Erdos, researchers contributing earlier claims,
+  Mathlib contributors, Formal Conjectures authors,
+  and AI-assisted mathematical development.
