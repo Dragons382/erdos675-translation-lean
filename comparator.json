@@ -5,11 +5,7 @@
     "Erdos675Exact.erdos_675",
     "Erdos675Exact.universal_sparse_extension"
   ],
-  "definition_names": [
-    "Erdos675Exact.IsTranslation",
-    "Erdos675Exact.HasTranslationProperty",
-    "Erdos675Exact.composedOf"
-  ],
+  "definition_names": [],
   "permitted_axioms": [
     "propext",
     "Classical.choice",
